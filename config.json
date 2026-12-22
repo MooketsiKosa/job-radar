@@ -1,0 +1,48 @@
+{
+  "country": "za",
+  "searches": [
+    "junior java developer",
+    "java developer graduate",
+    "junior c# developer",
+    "junior .net developer",
+    "ai engineer",
+    "machine learning engineer junior"
+  ],
+  "max_days_old": 2,
+  "results_per_search": 30,
+  "max_years_experience": 3,
+  "exclude_title_words": [
+    "senior",
+    "lead",
+    "principal",
+    "head of",
+    "manager",
+    "architect"
+  ],
+  "tracks": {
+    "ai": [
+      "ai engineer",
+      "machine learning",
+      "ml engineer",
+      "llm",
+      "artificial intelligence",
+      "generative ai"
+    ],
+    "java": [
+      "java",
+      "spring boot"
+    ],
+    "csharp": [
+      "c#",
+      ".net",
+      "dotnet",
+      "asp.net"
+    ]
+  },
+  "max_jobs_to_score": 40,
+  "top_n": 10,
+  "min_score": 40,
+  "scorer": "local",
+  "gemini_model": "gemini-2.5-flash",
+  "claude_model": "claude-haiku-5-5"
+}
